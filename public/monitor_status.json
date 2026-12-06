@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T22:20:17.398034+00:00",
+  "checked_at": "2026-12-06T03:58:53.062720+00:00",
   "notices": [
     {
       "gid": "1848557880481669",
@@ -9,7 +9,13 @@
       "sha256": "0a8f96b82ba9f20badc387ed7b69b284c294aa01ee42fd391fe36e4dc4921621"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "gid": "1851095567583348",
+      "reason": "official_effective_time_needs_review",
+      "source": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567583348"
+    }
+  ],
   "source_errors": [],
   "changed_native_ids": [],
   "state": "verified",
