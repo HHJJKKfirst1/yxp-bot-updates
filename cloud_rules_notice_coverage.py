@@ -58,6 +58,17 @@ def balance_parts(notice):
             if (len(headings) >= 4 and names == expected and
                     len({heading(h)[0] for h in headings[:4]}) == 1):
                 return content[headings[0].start():headings[3].start()], [], None
+            # The Dec 7 4th Anniversary notice has no Balance Adjustment heading;
+            # its sole gameplay mechanics section updates the Battle of Hundred
+            # Schools season Immortal Fate pools.
+            season_mech = [i for i, h in enumerate(headings)
+                           if plain(re.sub(r'^\s*\d+[.、)]\s*', '', heading(h)[1])).rstrip(':：').lower()
+                           == 'battleofhundredschoolsseasonmechanicsupdated']
+            if len(season_mech) == 1:
+                idx = season_mech[0]
+                lvl, title = heading(headings[idx])
+                end = next((h.start() for h in headings[idx + 1:] if heading(h)[0] <= lvl), len(content))
+                return content[headings[idx].end():end], [(lvl, title)], None
             return '', [], 'balance_section_requires_review'
         return content, [], None
     index = balances[0]

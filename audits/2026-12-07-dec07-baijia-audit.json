@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "notice_gid": "1851095567583348",
+  "title": "4th Anniversary Event Coming Soon",
+  "source": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567583348",
+  "effective_at": "2026-12-07T11:00:00+08:00",
+  "reviewed_at": "2026-12-08T03:12:00+08:00",
+  "game_build_id": 27200831,
+  "engine_contract": "numeric-templates-7",
+  "minimum_assistant_version": "1.1.357",
+  "balance_sha256": "7a0c6bc606b8d380a7d120e0e11f1fb563da73e0d4d9fc0a7ab79a8e553428cb",
+  "assistant_commits": [
+    "fed2d28e99b26b75f548b85c900c8e66cf34ed13",
+    "431eb2ab",
+    "eb34773ceb69e4faa4377612b3b5b359b331a380",
+    "293c0333"
+  ],
+  "conclusion": "All 8 season-mechanics items from the Dec 7 4th Anniversary announcement (189 new Baijia Immortal Fates across Ni Jue, Character Phantom, Inspiration Sword Devil, Spirit of Earth, Yu He, and existing cultivators + 35 new cards + Build 27200831 catalog) have been adapted in client simulator, Bun bytecode kernel, Baijia contracts, Coach/Auto heuristics, and local selection-rate advisor (293/293 selection-rate & Dec 7 tests passing). No existing registered numeric card faces were altered.",
+  "items": [
+    "001-c0263eefc872fcc6: Added over 160 new Immortal Fates, distributed as follows.",
+    "002-0459557defbf4dee: Updates to existing Cultivators",
+    "003-2f76034a872ef403: New Cultivators and Immortal Fate Pools added",
+    "004-248369a9a5afc095: Ni Jue (Provides 2 exclusive Immortal Fates for each character, expanding build directions)",
+    "005-65f37194a040aa98: Character Phantom (Characters not present in the current match will randomly appear as Phantom Cultivators, offering a related special Immortal Fate to all players)",
+    "006-84e8abb2ffc878f8: Inspiration Sword Devil (Provides a series of special card-based Immortal Fates)",
+    "007-4b472d86dd3a2d02: Spirit of Earth (Provides defense-related Immortal Fates)",
+    "008-271de05b124abbc2: Yu He (Provides alchemy-related Immortal Fates)"
+  ]
+}

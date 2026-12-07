@@ -3555,6 +3555,84 @@
           ]
         }
       }
+    },
+    "1851095567583348": {
+      "source": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567583348",
+      "balance_sha256": "7a0c6bc606b8d380a7d120e0e11f1fb563da73e0d4d9fc0a7ab79a8e553428cb",
+      "items": {
+        "001-c0263eefc872fcc6": {
+          "item_sha256": "c0263eefc872fcc6121f178ced7cc16d5d13ec8785b4444c29afaaf7992175b2",
+          "kind": "mechanism",
+          "engine_contract": "numeric-templates-7",
+          "minimum_assistant_version": "1.1.357",
+          "evidence_sha256": [
+            "9e0f33474cce71d855416854ed477524383e2f802fa68e6199404a19180aa8ca"
+          ]
+        },
+        "002-0459557defbf4dee": {
+          "item_sha256": "0459557defbf4dee5de0d92c81d7ecbe2be09c4456dbd5525bbc3e780c806745",
+          "kind": "mechanism",
+          "engine_contract": "numeric-templates-7",
+          "minimum_assistant_version": "1.1.357",
+          "evidence_sha256": [
+            "9e0f33474cce71d855416854ed477524383e2f802fa68e6199404a19180aa8ca"
+          ]
+        },
+        "003-2f76034a872ef403": {
+          "item_sha256": "2f76034a872ef403d233516f9238be762274047c784401e4433621f963404b40",
+          "kind": "mechanism",
+          "engine_contract": "numeric-templates-7",
+          "minimum_assistant_version": "1.1.357",
+          "evidence_sha256": [
+            "9e0f33474cce71d855416854ed477524383e2f802fa68e6199404a19180aa8ca"
+          ]
+        },
+        "004-248369a9a5afc095": {
+          "item_sha256": "248369a9a5afc09539d8ad985b6cef841e2b4c7b89d996cfb874bc8c9c37f52c",
+          "kind": "mechanism",
+          "engine_contract": "numeric-templates-7",
+          "minimum_assistant_version": "1.1.357",
+          "evidence_sha256": [
+            "9e0f33474cce71d855416854ed477524383e2f802fa68e6199404a19180aa8ca"
+          ]
+        },
+        "005-65f37194a040aa98": {
+          "item_sha256": "65f37194a040aa98ad7212903e8bf8f6784900214a2126fcb362ed34247b0133",
+          "kind": "mechanism",
+          "engine_contract": "numeric-templates-7",
+          "minimum_assistant_version": "1.1.357",
+          "evidence_sha256": [
+            "9e0f33474cce71d855416854ed477524383e2f802fa68e6199404a19180aa8ca"
+          ]
+        },
+        "006-84e8abb2ffc878f8": {
+          "item_sha256": "84e8abb2ffc878f88a9537ec5aa04618668fea5ed590fb3cbc9ad6b87e250e99",
+          "kind": "mechanism",
+          "engine_contract": "numeric-templates-7",
+          "minimum_assistant_version": "1.1.357",
+          "evidence_sha256": [
+            "9e0f33474cce71d855416854ed477524383e2f802fa68e6199404a19180aa8ca"
+          ]
+        },
+        "007-4b472d86dd3a2d02": {
+          "item_sha256": "4b472d86dd3a2d02d17a8423e83d4229b466af07cfe55bdbfe6a39ff4c10e74b",
+          "kind": "mechanism",
+          "engine_contract": "numeric-templates-7",
+          "minimum_assistant_version": "1.1.357",
+          "evidence_sha256": [
+            "9e0f33474cce71d855416854ed477524383e2f802fa68e6199404a19180aa8ca"
+          ]
+        },
+        "008-271de05b124abbc2": {
+          "item_sha256": "271de05b124abbc210fa3b7cce5f687bf9b7c2d2340603643968e68b767239b7",
+          "kind": "mechanism",
+          "engine_contract": "numeric-templates-7",
+          "minimum_assistant_version": "1.1.357",
+          "evidence_sha256": [
+            "9e0f33474cce71d855416854ed477524383e2f802fa68e6199404a19180aa8ca"
+          ]
+        }
+      }
     }
   }
 }
